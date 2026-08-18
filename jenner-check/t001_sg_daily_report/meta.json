@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_sg_daily_report",
+  "source_file": "S & G Daily Report.sas",
+  "source_blob_sha": "b09c54eae71fe8972cbcf7e2f17c3b361e96c0e7",
+  "source_commit": "c9d0d20a70a9ff779e221b2d0d8e2d195b142489",
+  "notes": "script.sas is byte-identical to the repo's only .sas file (a daily loan-application report: duration calcs, a prior-day filter, then PROC SQL + PROC PRINT). It calls %datechange(), which this repo does not define; autoexec.sas reproduces that macro verbatim from this same org's sibling repo OneyOperationSupport/Macro-Sysinfo (Macro & Sysinfo.sas), which is the actual source of the macro, plus a small synthetic WORK.DPS_APPLY_INFO&day. dataset shaped like the columns the script reads (all fabricated, no real applicant/financial data). &day. is derived the same way the sibling script derives it."
+}

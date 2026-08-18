@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-08-18T22:42:40Z",
+  "_captured_run_id": "r_b5aaf1c5d79544aebe1503890811e771",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA WORK.DPS_DAILYAPPLY_INFO20200101",
+    "NOTE: Table result created.",
+    "NOTE: PROC SQL statement used.",
+    "NOTE: PROC PRINT data=result"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
